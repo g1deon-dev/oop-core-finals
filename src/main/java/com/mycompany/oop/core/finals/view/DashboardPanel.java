@@ -113,7 +113,8 @@ public class DashboardPanel extends javax.swing.JFrame {
         String fullName = session.getCurrentUser().getFullName();
         jLabel2.setText("Welcome back, " + fullName + "!");
         jLabel5.setText(fullName);
-        jLabel4.setText(session.getCurrentUser().getRole().name());
+        jLabel4.setText("");
+        jLabel4.setVisible(false);
 
         loadDashboardData();
     }

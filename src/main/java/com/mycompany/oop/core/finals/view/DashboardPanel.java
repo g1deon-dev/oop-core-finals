@@ -73,6 +73,7 @@ public class DashboardPanel extends javax.swing.JFrame {
     private final RentalService rentalService = new RentalService();
 
     private final JButton btnPromosNav = new JButton("PROMOS");
+    private final JButton btnSalesReportNav = new JButton("SALES REPORT");
     private YearMonth currentMonth = YearMonth.now();
     private LocalDate selectedDate = LocalDate.now();
     private List<Rental> cachedRentals = new ArrayList<>();
@@ -305,11 +306,20 @@ public class DashboardPanel extends javax.swing.JFrame {
         getContentPane().setLayout(new BorderLayout());
         getContentPane().add(scroll, BorderLayout.CENTER);
 
+        // Adjust to fill the entire screen and eliminate blank margins
         Dimension screen = Toolkit.getDefaultToolkit().getScreenSize();
-        int width = Math.min(1280, screen.width - 40);
-        int height = Math.min(800, screen.height - 60);
-        setSize(width, height);
+        setSize(screen);
+        // Maximize the window (covers the task bar as well)
+        setExtendedState(JFrame.MAXIMIZED_BOTH);
         setLocationRelativeTo(null);
+        // Ensure UI recomputes layout on any resize
+        addComponentListener(new java.awt.event.ComponentAdapter() {
+            @Override
+            public void componentResized(java.awt.event.ComponentEvent e) {
+                revalidate();
+                repaint();
+            }
+        });
     }
 
     private void styleSidebarButton(JButton btn, boolean active, Color activeBg, Color accentIce, Color fg) {

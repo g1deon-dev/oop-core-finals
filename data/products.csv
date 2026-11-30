@@ -1,1 +1,7 @@
 product_id,product_name,price_centavos,quantity,low_stock_threshold,is_active
+1,Tote bag,20000,20,3,false
+2,test1,100,3,5,false
+3,Lanyard,12000,35,5,true
+4,M pins,2000,27,5,true
+5,S pins,1500,15,5,true
+6,Org Cap,20000,0,5,true

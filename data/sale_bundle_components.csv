@@ -1,0 +1,6 @@
+component_id,sale_item_id,product_id,component_name_snapshot,quantity_per_bundle,total_deducted_quantity
+1,2,3,Lanyard,1,3
+2,2,4,M pins,1,3
+3,2,5,S pins,1,3
+4,3,3,Lanyard,1,2
+5,3,5,S pins,1,2

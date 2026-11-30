@@ -1,5 +1,6 @@
 user_id,username,full_name,password_hash,password_salt,role,is_active
 1,admin,Chairperson Admin,ZavffZIaDog7bCTSpgpkHHLmtwLiFBrEZsL28kz0e2A=,wIs6suwBbmqlR8ZB8Fb/og==,CHAIRPERSON,true
-2,manager,Business Manager,9GWeHWw7rHEyhpIEX0bstyGyDspblimdh4N3pR4M7EI=,bYsunU/Zb3IrVjeQX3SQKg==,BUSINESS_MANAGER,true
-3,admin2,Admin 2,24P8JwKlV7ELfWtdVdaRyO4UDjIC8+6gWAaY7IgKI4s=,qR0gNhOxzjFRoEKmOBj7pQ==,CHAIRPERSON,true
-4,admin3,Admin 3,uy8DgT+4Q86wRpP1lHBFKW5aaxB1VnATZS+SDlgd/DY=,3aV39/F366FKh2ABhQA4Ig==,BUSINESS_MANAGER,true
+2,manager,Business Manager,9GWeHWw7rHEyhpIEX0bstyGyDspblimdh4N3pR4M7EI=,bYsunU/Zb3IrVjeQX3SQKg==,BUSINESS_MANAGER,false
+3,admin2,Admin 2,24P8JwKlV7ELfWtdVdaRyO4UDjIC8+6gWAaY7IgKI4s=,qR0gNhOxzjFRoEKmOBj7pQ==,CHAIRPERSON,false
+4,admin3,Admin 3,uy8DgT+4Q86wRpP1lHBFKW5aaxB1VnATZS+SDlgd/DY=,3aV39/F366FKh2ABhQA4Ig==,BUSINESS_MANAGER,false
+5,charlie,charlie recato,Edy2zGycqWFUCDu7gT949gUfQfx43/xHosJc+3jTE/A=,cBhHtbilg9VXJd9nwOm+hQ==,BUSINESS_MANAGER,false

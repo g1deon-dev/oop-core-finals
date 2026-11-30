@@ -1,1 +1,4 @@
 sale_item_id,sale_id,product_id,bundle_id,item_name_snapshot,price_centavos_snapshot,quantity,subtotal_centavos
+1,1,2,,test1,100,7,700
+2,2,,1,Back2School,14000,3,42000
+3,3,,1,Back2School,14000,2,28000

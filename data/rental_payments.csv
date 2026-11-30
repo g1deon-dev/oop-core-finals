@@ -1,0 +1,4 @@
+payment_id,rental_id,amount_centavos,payment_method,payment_date,payment_status
+1,1,35000,CASH,2026-11-29T00:23:03.940025600,PAID
+2,2,35000,CASH,2026-11-29T11:59:14.802805500,PAID
+3,3,35000,CASH,2026-11-29T12:09:54.086082100,PAID
